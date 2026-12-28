@@ -94,7 +94,15 @@
             "loc": "카리스호텔"
           }
         ],
-        "2": [],
+        "2": [
+          {
+            "id": "eszxgs4b",
+            "groupId": "eszxgs4b",
+            "time": "",
+            "title": "학습휴가",
+            "loc": ""
+          }
+        ],
         "3": [
           {
             "id": "et6yhj3d",
